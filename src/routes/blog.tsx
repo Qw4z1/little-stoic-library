@@ -41,17 +41,17 @@ function BlogIndex() {
         <p className="text-lg text-muted-foreground">Short, practical reads on living calmly with ancient ideas.</p>
       </header>
       <nav aria-label="Filter by topic" className="mt-10 flex flex-wrap gap-2">
-        <Link to="/blog" search={{}} className={chip(!hub)}>All</Link>
+        <Link to="/blog/" search={{}} className={chip(!hub)}>All</Link>
         {HUBS.map((h) => (
-          <Link key={h.slug} to="/blog" search={{ hub: h.slug }} className={chip(hub === h.slug)}>{h.name}</Link>
+          <Link key={h.slug} to="/blog/" search={{ hub: h.slug }} className={chip(hub === h.slug)}>{h.name}</Link>
         ))}
       </nav>
       <div className="mt-10"><PostGrid posts={items} /></div>
       {totalPages > 1 && (
         <nav aria-label="Pagination" className="mt-12 flex items-center justify-center gap-4">
-          {page > 1 && <Link to="/blog" search={{ hub, page: page - 1 }} className="btn-outline">Newer</Link>}
+          {page > 1 && <Link to="/blog/" search={{ hub, page: page - 1 }} className="btn-outline">Newer</Link>}
           <span className="text-sm text-muted-foreground">Page {page} of {totalPages}</span>
-          {page < totalPages && <Link to="/blog" search={{ hub, page: page + 1 }} className="btn-outline">Older</Link>}
+          {page < totalPages && <Link to="/blog/" search={{ hub, page: page + 1 }} className="btn-outline">Older</Link>}
         </nav>
       )}
     </div>

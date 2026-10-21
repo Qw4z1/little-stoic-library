@@ -26,7 +26,7 @@ function NotFoundComponent() {
         </p>
         <div className="mt-6 flex justify-center gap-3">
           <Link to="/" className="btn-primary">Home</Link>
-          <Link to="/blog" className="btn-outline">Blog</Link>
+          <Link to="/blog/" className="btn-outline">Blog</Link>
         </div>
       </div>
     </div>

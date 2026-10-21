@@ -261,7 +261,7 @@ function Home() {
             <p className="eyebrow">The Guided Journal</p>
             <h2 className="text-4xl md:text-5xl">100 Stoic questions to live with greater clarity</h2>
             <p className="max-w-lg text-muted-foreground">A printed companion to the app. Ten themes, one question at a time.</p>
-            <Link to="/guided-journal" className="btn-primary">See the journal</Link>
+            <Link to="/guided-journal/" className="btn-primary">See the journal</Link>
           </div>
         </div>
       </section>
@@ -272,7 +272,7 @@ function Home() {
           <p className="eyebrow">Start here</p>
           <h2 className="mt-3 text-4xl md:text-5xl">New to Stoicism? Read these first.</h2>
           <div className="mt-12"><PostGrid posts={featured} /></div>
-          <Link to="/blog" className="btn-outline mt-10">All articles</Link>
+          <Link to="/blog/" className="btn-outline mt-10">All articles</Link>
         </div>
       </section>
 

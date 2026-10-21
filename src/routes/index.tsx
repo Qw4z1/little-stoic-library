@@ -218,7 +218,7 @@ function Home() {
               <blockquote className="font-serif text-xl leading-snug">"{r.text}"</blockquote>
               <figcaption className="mt-auto flex items-center gap-2 text-sm text-muted-foreground">
                 <svg aria-hidden="true" viewBox="0 0 24 24" className="h-4 w-4 fill-current text-terracotta">
-                  <path d="M3.6 1.8c-.4.2-.6.7-.6 1.3v17.8c0 .6.2 1.1.6 1.3l9.9-10.2L3.6 1.8Zm12.3 7.9-2.6-2.7 6.9-3.6c.6-.3 1.1-.1 1.4.3l-5.7 6Zm0 4.6 5.7 6c-.3.4-.8.6-1.4.3l-6.9-3.6 2.6-2.7ZM5.5 12.2l8.9-9.2 5.2 9.2-5.2 9.2-8.9-9.2Z" />
+                  <path d="M5 3.5c0-.9.98-1.45 1.74-.98l13.2 8.06c.75.46.75 1.5 0 1.96L6.74 20.6C5.98 21.07 5 20.52 5 19.62V3.5Z" />
                 </svg>
                 {r.name} · {r.platform}
               </figcaption>

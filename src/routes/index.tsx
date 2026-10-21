@@ -3,7 +3,6 @@ import screenshot from "@/assets/app-screen-widget.webp";
 import shareImage from "@/assets/app-screenshot.webp";
 import quote1 from "@/assets/quote-1.webp";
 import quote2 from "@/assets/quote-2.webp";
-import journalCover from "@/assets/journal-cover.webp";
 import { RatingLine, StoreBadges } from "@/components/StoreBadges";
 import { StickyAppBar } from "@/components/SiteChrome";
 import { PostGrid } from "@/components/PostCard";
@@ -253,20 +252,8 @@ function Home() {
         </div>
       </section>
 
-      {/* 9. Journal */}
-      <section className="section container-page">
-        <div className="grid items-center gap-10 md:grid-cols-[0.7fr_1.3fr]">
-          <img src={journalCover} alt="Cover of the Daily Stoic Wisdom Guided Journal" width={683} height={1024} loading="lazy" decoding="async" className="mx-auto w-56 rounded-lg shadow-[var(--shadow-phone)] md:w-full md:max-w-xs" />
-          <div className="space-y-5">
-            <p className="eyebrow">The Guided Journal</p>
-            <h2 className="text-4xl md:text-5xl">100 Stoic questions to live with greater clarity</h2>
-            <p className="max-w-lg text-muted-foreground">A printed companion to the app. Ten themes, one question at a time.</p>
-            <Link to="/guided-journal/" className="btn-primary">See the journal</Link>
-          </div>
-        </div>
-      </section>
 
-      {/* 10. Start here */}
+      {/* 9. Start here */}
       <section className="section bg-secondary">
         <div className="container-page">
           <p className="eyebrow">Start here</p>
@@ -276,7 +263,7 @@ function Home() {
         </div>
       </section>
 
-      {/* 11. Newsletter */}
+      {/* 10. Newsletter */}
       <section className="section container-page">
         <div className="rounded-3xl bg-ink px-6 py-14 text-ink-foreground md:px-16">
           <p className="eyebrow !text-sand">Free email course</p>
@@ -286,7 +273,7 @@ function Home() {
         </div>
       </section>
 
-      {/* 12. FAQ */}
+      {/* 11. FAQ */}
       <section className="section container-page max-w-3xl" aria-labelledby="faq-heading">
         <p className="eyebrow">FAQ</p>
         <h2 id="faq-heading" className="mt-3 text-4xl md:text-5xl">Questions</h2>

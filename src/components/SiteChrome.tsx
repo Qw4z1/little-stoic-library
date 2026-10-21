@@ -14,8 +14,7 @@ export function SiteHeader() {
         </Link>
         <nav aria-label="Main" className="flex items-center gap-5 text-sm font-medium">
           <Link to="/blog/" className="hidden hover:text-terracotta-ink sm:inline">Blog</Link>
-          <Link to="/guided-journal/" className="hidden hover:text-terracotta-ink sm:inline">Guided Journal</Link>
-          <Link to="/about/" className="hidden hover:text-terracotta-ink md:inline">About</Link>
+          <Link to="/about/" className="hidden hover:text-terracotta-ink sm:inline">About</Link>
           <Link to="/" hash="download" className="btn-primary !px-4 !py-2 text-sm">Get the app</Link>
         </nav>
       </div>
@@ -34,7 +33,6 @@ export function SiteFooter() {
         </div>
         <nav aria-label="Footer" className="grid grid-cols-2 gap-x-6 gap-y-3 text-sm md:col-span-2 md:grid-cols-3">
           <Link to="/blog/" className="hover:underline">Blog</Link>
-          <Link to="/guided-journal/" className="hover:underline">Guided Journal</Link>
           <Link to="/about/" className="hover:underline">About</Link>
           <Link to="/contact/" className="hover:underline">Contact</Link>
           <Link to="/privacy-policy/" className="hover:underline">Privacy Policy</Link>

@@ -3,7 +3,6 @@ import screenshot from "@/assets/app-screen-widget.webp";
 import shareImage from "@/assets/app-screenshot.webp";
 import quote1 from "@/assets/quote-1.webp";
 import quote2 from "@/assets/quote-2.webp";
-import journalCover from "@/assets/journal-cover.webp";
 import { RatingLine, StoreBadges } from "@/components/StoreBadges";
 import { StickyAppBar } from "@/components/SiteChrome";
 import { PostGrid } from "@/components/PostCard";

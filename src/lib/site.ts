@@ -10,7 +10,7 @@ export const PLAY_STORE_URL =
 /** Only real, user-supplied numbers. Never invent new ones. */
 export const STATS = {
   iosRating: "4.7",
-  androidRating: "4.5",
+  androidRating: "4.8",
   downloads: "10,000+",
   downloadsShort: "10K+",
   newsletterReaders: "900+",
@@ -26,11 +26,6 @@ export const NEWSLETTER = {
   emailFieldName: "email",
 };
 
-/** Guided Journal: replace with your real price and checkout link. */
-export const JOURNAL = {
-  priceLabel: "[Price placeholder]",
-  buyUrl: "",
-};
 
 export type HubKind = "topic" | "philosopher";
 export type Hub = { slug: string; name: string; kind: HubKind; intro: string; prompt: string };

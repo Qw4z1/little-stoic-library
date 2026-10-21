@@ -6,7 +6,6 @@ export function buildSitemap() {
   const entries: { loc: string; lastmod?: string }[] = [
     { loc: "/" },
     { loc: "/blog/" },
-    { loc: "/guided-journal/" },
     { loc: "/about/" },
     { loc: "/contact/" },
     { loc: "/privacy-policy/" },

@@ -79,10 +79,10 @@ const VOICES: { name: string; note: string; href?: string }[] = [
   { name: "Ryan Holiday", note: "Modern voice" },
 ];
 
-const REVIEWS: ({ name: string; platform: string; text: string; stars: number | null } | null)[] = [
-  { name: "Donielle", platform: "Google Play", text: "I really like this. The quotes are different to others", stars: null },
-  null,
-  null,
+const REVIEWS: { name: string; platform: string; text: string; stars: number }[] = [
+  { name: "Ella Mariz Pasco", platform: "Google Play", text: "amazing, it really helps me to ease my mind.", stars: 5 },
+  { name: "Dennoh", platform: "Google Play", text: "helps one when in dilemma situations,when one is going through hard part of life as you know some matters can't be shared but here are surely solved 😀 great app for sure I give it 10/10💯✅", stars: 5 },
+  { name: "Abel Clinton", platform: "Google Play", text: "From Gratitude to Gratitude.", stars: 4 },
 ];
 
 function Home() {
@@ -207,21 +207,23 @@ function Home() {
       {/* 7. Reviews */}
       <section className="section container-page">
         <p className="eyebrow">Reviews</p>
-        <h2 className="mt-3 text-4xl md:text-5xl">From the stores.</h2>
-        <div className="mt-12 grid gap-6 md:grid-cols-3">
-          {REVIEWS.map((r, i) =>
-            r ? (
-              <figure key={i} className="card-soft flex flex-col gap-4 p-7">
-                {r.stars && <p aria-label={`${r.stars} out of 5 stars`} className="text-terracotta">{"★".repeat(r.stars)}</p>}
-                <blockquote className="font-serif text-xl leading-snug">"{r.text}"</blockquote>
-                <figcaption className="mt-auto text-sm text-muted-foreground">{r.name} · {r.platform}</figcaption>
-              </figure>
-            ) : (
-              <div key={i} className="placeholder-slot flex min-h-48 items-center justify-center p-7 text-center text-sm">
-                Review slot {i + 1}: add a real store review (name, platform, stars).
-              </div>
-            ),
-          )}
+        <h2 className="mt-3 text-4xl md:text-5xl">What readers say.</h2>
+        <div className="mt-12 flex snap-x snap-mandatory gap-6 overflow-x-auto pb-2 md:grid md:grid-cols-3 md:overflow-visible md:pb-0">
+          {REVIEWS.map((r) => (
+            <figure key={r.name} className="card-soft flex min-w-[85%] snap-start flex-col gap-4 p-7 md:min-w-0">
+              <p aria-label={`${r.stars} out of 5 stars`} className="text-lg tracking-widest text-terracotta">
+                {"★".repeat(r.stars)}
+                <span className="text-muted-foreground/40">{"★".repeat(5 - r.stars)}</span>
+              </p>
+              <blockquote className="font-serif text-xl leading-snug">"{r.text}"</blockquote>
+              <figcaption className="mt-auto flex items-center gap-2 text-sm text-muted-foreground">
+                <svg aria-hidden="true" viewBox="0 0 24 24" className="h-4 w-4 fill-current text-terracotta">
+                  <path d="M3.6 1.8c-.4.2-.6.7-.6 1.3v17.8c0 .6.2 1.1.6 1.3l9.9-10.2L3.6 1.8Zm12.3 7.9-2.6-2.7 6.9-3.6c.6-.3 1.1-.1 1.4.3l-5.7 6Zm0 4.6 5.7 6c-.3.4-.8.6-1.4.3l-6.9-3.6 2.6-2.7ZM5.5 12.2l8.9-9.2 5.2 9.2-5.2 9.2-8.9-9.2Z" />
+                </svg>
+                {r.name} · {r.platform}
+              </figcaption>
+            </figure>
+          ))}
         </div>
       </section>
 

@@ -10,6 +10,8 @@ export const getRouter = () => {
     context: { queryClient },
     scrollRestoration: true,
     defaultPreloadStaleTime: 0,
+    // Existing WordPress URLs all end in "/" — keep them identical.
+    trailingSlash: "always",
   });
 
   return router;

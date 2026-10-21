@@ -25,27 +25,27 @@ const files = import.meta.glob("../content/posts/*.md", {
 export function parseFrontmatter(raw: string): Post {
   const m = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
   if (!m) throw new Error("Post is missing frontmatter");
-  const data: Record<string, string> = {};
-  for (const line of m[1].split(/\r?\n/)) {
+  const data = new Map<string, string>();
+  for (const line of m[1]!.split(/\r?\n/)) {
     const i = line.indexOf(":");
     if (i < 0) continue;
     const key = line.slice(0, i).trim();
     let val = line.slice(i + 1).trim();
     if (val.startsWith('"') && val.endsWith('"')) val = val.slice(1, -1).replace(/\\"/g, '"');
-    data[key] = val;
+    data.set(key, val);
   }
   return {
-    title: data.title ?? "",
-    slug: data.slug ?? "",
-    date: data.date ?? "",
-    updated: data.updated || data.date || "",
-    author: data.author || "Daily Stoic Wisdom",
-    description: data.description ?? "",
-    hub: data.hub ?? "",
-    featuredImage: data.featuredImage ?? "",
-    feature: data.feature !== "false",
-    prompt: data.prompt ?? "",
-    body: m[2].replace(/<!--[\s\S]*?-->/g, "").trim(),
+    title: data.get("title") ?? "",
+    slug: data.get("slug") ?? "",
+    date: data.get("date") ?? "",
+    updated: data.get("updated") || data.get("date") || "",
+    author: data.get("author") || "Daily Stoic Wisdom",
+    description: data.get("description") ?? "",
+    hub: data.get("hub") ?? "",
+    featuredImage: data.get("featuredImage") ?? "",
+    feature: data.get("feature") !== "false",
+    prompt: data.get("prompt") ?? "",
+    body: (m[2] ?? "").replace(/<!--[\s\S]*?-->/g, "").trim(),
   };
 }
 
@@ -61,7 +61,7 @@ export function toMeta({ body: _b, ...meta }: Post): PostMeta {
   return meta;
 }
 
-export function listPosts(opts: { hub?: string; page?: number }, source: Post[] = allPosts) {
+export function listPosts(opts: { hub?: string | undefined; page?: number | undefined }, source: Post[] = allPosts) {
   const filtered = opts.hub ? source.filter((p) => p.hub === opts.hub) : source;
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const page = Math.min(Math.max(1, opts.page ?? 1), totalPages);
@@ -111,7 +111,7 @@ export function renderPost(body: string) {
   html = html.replace(/<img /g, '<img loading="lazy" decoding="async" ');
   // Split after the first section so the app card can sit between sections.
   const h2s = [...html.matchAll(/<h2 /g)];
-  const splitAt = h2s.length >= 2 ? h2s[1].index! : -1;
+  const splitAt = h2s.length >= 2 ? h2s[1]!.index! : -1;
   return {
     intro: splitAt > 0 ? html.slice(0, splitAt) : html,
     rest: splitAt > 0 ? html.slice(splitAt) : "",

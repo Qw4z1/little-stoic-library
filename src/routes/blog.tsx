@@ -5,12 +5,12 @@ import { listPosts } from "@/lib/posts";
 import { HUBS, SITE_NAME, getHub } from "@/lib/site";
 import { breadcrumbLd, seo } from "@/lib/seo";
 
-type Search = { page?: number; hub?: string };
+type Search = { page?: number | undefined; hub?: string | undefined };
 
 export const Route = createFileRoute("/blog")({
   validateSearch: (s: Record<string, unknown>): Search => ({
-    page: Number(s.page) > 1 ? Math.floor(Number(s.page)) : undefined,
-    hub: typeof s.hub === "string" && getHub(s.hub) ? s.hub : undefined,
+    page: Number(s["page"]) > 1 ? Math.floor(Number(s["page"])) : undefined,
+    hub: typeof s["hub"] === "string" && getHub(s["hub"]) ? s["hub"] : undefined,
   }),
   loaderDeps: ({ search }) => search,
   loader: ({ deps }) => listPosts({ hub: deps.hub, page: deps.page }),

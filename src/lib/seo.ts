@@ -6,7 +6,7 @@ type SeoInput = {
   path: string;
   type?: "website" | "article";
   /** Absolute or root-relative image path (will be made absolute). */
-  image?: string;
+  image?: string | undefined;
   jsonLd?: object[];
 };
 

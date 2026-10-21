@@ -14,7 +14,7 @@ describe("blog rules", () => {
     expect(PAGE_SIZE).toBe(12);
     expect(items).toHaveLength(12);
     expect(totalPages).toBe(3);
-    expect(items[0].slug).toBe("when-everything-falls-apart-how-stoicism-becomes-your-anchor");
+    expect(items[0]?.slug).toBe("when-everything-falls-apart-how-stoicism-becomes-your-anchor");
   });
   it("never features the election post", () => {
     expect(getFeatured().map((p) => p.slug)).not.toContain(ELECTION);

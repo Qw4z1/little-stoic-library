@@ -58,7 +58,7 @@ export function StickyAppBar({ targetId }: { targetId: string }) {
   useEffect(() => {
     const el = document.getElementById(targetId);
     if (!el) return;
-    const io = new IntersectionObserver(([e]) => setShow(!e.isIntersecting));
+    const io = new IntersectionObserver(([e]) => setShow(!e?.isIntersecting));
     io.observe(el);
     return () => io.disconnect();
   }, [targetId]);

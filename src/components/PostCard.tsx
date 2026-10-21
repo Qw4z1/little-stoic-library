@@ -18,7 +18,7 @@ export function PostCard({ post }: { post: PostMeta }) {
       <div className="flex flex-1 flex-col gap-3 p-6">
         {hub && <p className="eyebrow">{hub.name}</p>}
         <h3 className="text-xl leading-snug">
-          <Link to="/$slug" params={{ slug: post.slug }} className="after:absolute-none group-hover:text-terracotta-ink">
+          <Link to="/$slug" params={{ slug: post.slug }} className="group-hover:text-terracotta-ink">
             {post.title}
           </Link>
         </h3>

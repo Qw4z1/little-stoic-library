@@ -82,7 +82,7 @@ const VOICES: { name: string; note: string; href?: string }[] = [
 const REVIEWS: { name: string; platform: string; text: string; stars: number }[] = [
   { name: "Ella Mariz Pasco", platform: "Google Play", text: "amazing, it really helps me to ease my mind.", stars: 5 },
   { name: "Dennoh", platform: "Google Play", text: "helps one when in dilemma situations,when one is going through hard part of life as you know some matters can't be shared but here are surely solved 😀 great app for sure I give it 10/10💯✅", stars: 5 },
-  { name: "Abel Clinton", platform: "Google Play", text: "From Gratitude to Gratitude.", stars: 4 },
+  { name: "Abel Clinton", platform: "Google Play", text: "From gratitude to GRATITUDE", stars: 4 },
 ];
 
 function Home() {

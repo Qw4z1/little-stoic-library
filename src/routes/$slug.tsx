@@ -98,11 +98,9 @@ function PostPage() {
         </nav>
       )}
 
-      <div className="prose-stoic mt-10">
-        <div dangerouslySetInnerHTML={{ __html: html.intro }} />
-        {html.rest && <AppDownloadCard placement="post_mid" />}
-        {html.rest && <div dangerouslySetInnerHTML={{ __html: html.rest }} />}
-      </div>
+      <div className="prose-stoic mt-10" dangerouslySetInnerHTML={{ __html: html.intro }} />
+      {html.rest && <AppDownloadCard placement="post_mid" />}
+      {html.rest && <div className="prose-stoic" dangerouslySetInnerHTML={{ __html: html.rest }} />}
 
       <aside className="mt-12 rounded-2xl border-l-4 border-terracotta bg-secondary p-6 md:p-8">
         <p className="eyebrow">Try this today</p>

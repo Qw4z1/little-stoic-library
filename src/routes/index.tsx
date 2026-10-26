@@ -101,7 +101,7 @@ function Home() {
           </div>
           <div className="mx-auto w-full max-w-[17rem] md:max-w-[19rem]">
             <div className="phone-frame">
-              <img src={heroPhone} alt="Daily Stoic Wisdom widget showing a quote on an iPhone home screen" width={314} height={554} fetchPriority="high" />
+              <img src={heroPhone} alt="Daily Stoic Wisdom widget showing a quote on an iPhone home screen" width={314} height={546} fetchPriority="high" />
             </div>
           </div>
         </div>

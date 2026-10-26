@@ -1,8 +1,6 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
 import heroPhone from "@/assets/hero-phone.webp";
 import shareImage from "@/assets/app-screenshot.webp";
-import quote1 from "@/assets/quote-1.webp";
-import quote2 from "@/assets/quote-2.webp";
 import { RatingLine, StoreBadges } from "@/components/StoreBadges";
 import { StickyAppBar } from "@/components/SiteChrome";
 import { PostGrid } from "@/components/PostCard";
@@ -51,9 +49,9 @@ export const Route = createFileRoute("/")({
 });
 
 const STEPS = [
-  { title: "Read today's quote on your widget", text: "No app to open. Wisdom waits on your home screen.", img: quote1, alt: "Stoic quote card shown in the Daily Stoic Wisdom app" },
-  { title: "Answer one Stoic reflection prompt", text: "One question. One honest answer. Two minutes.", img: null, alt: "" },
-  { title: "Save and share the quotes that move you", text: "Build collections. Send a line to a friend who needs it.", img: quote2, alt: "Shareable Stoic quote image from the Daily Stoic Wisdom app" },
+  { title: "Read today's quote on your widget", text: "No app to open. Wisdom waits on your home screen." },
+  { title: "Answer one Stoic reflection prompt", text: "One question. One honest answer. Two minutes." },
+  { title: "Save and share the quotes that move you", text: "Build collections. Send a line to a friend who needs it." },
 ];
 
 const MOMENTS = [
@@ -131,20 +129,12 @@ function Home() {
       <section className="section container-page">
         <p className="eyebrow">How it works</p>
         <h2 className="mt-3 max-w-2xl text-4xl md:text-5xl">Two minutes a day. That's the whole habit.</h2>
-        <ol className="mt-12 grid gap-8 md:grid-cols-3">
+        <ol className="mt-12 grid gap-10 md:grid-cols-3 md:gap-8">
           {STEPS.map((s, i) => (
-            <li key={s.title} className="flex flex-col gap-4">
-              {s.img ? (
-                <img src={s.img} alt={s.alt} width={800} height={800} loading="lazy" decoding="async" className="aspect-square w-full rounded-2xl object-cover" />
-              ) : (
-                <div className="flex aspect-square w-full flex-col justify-center rounded-2xl bg-ink p-8 text-ink-foreground">
-                  <p className="eyebrow !text-sand">Today's reflection</p>
-                  <p className="mt-4 font-serif text-2xl leading-snug md:text-3xl">"What is one thing you're worrying about that is outside your control?"</p>
-                </div>
-              )}
+            <li key={s.title} className="border-t-2 border-terracotta pt-6">
               <p className="font-serif text-lg text-terracotta-ink">Step {i + 1}</p>
-              <h3 className="-mt-3 text-2xl">{s.title}</h3>
-              <p className="text-muted-foreground">{s.text}</p>
+              <h3 className="mt-2 text-2xl">{s.title}</h3>
+              <p className="mt-2 text-muted-foreground">{s.text}</p>
             </li>
           ))}
         </ol>

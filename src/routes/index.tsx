@@ -1,5 +1,5 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
-import screenshot from "@/assets/app-screen-widget.webp";
+import heroPhone from "@/assets/hero-phone.webp";
 import shareImage from "@/assets/app-screenshot.webp";
 import quote1 from "@/assets/quote-1.webp";
 import quote2 from "@/assets/quote-2.webp";
@@ -103,7 +103,7 @@ function Home() {
           </div>
           <div className="mx-auto w-full max-w-[17rem] md:max-w-[19rem]">
             <div className="phone-frame">
-              <img src={screenshot} alt="Daily Stoic Wisdom widget showing a quote on an iPhone home screen" width={348} height={800} fetchPriority="high" />
+              <img src={heroPhone} alt="Daily Stoic Wisdom widget showing a quote on an iPhone home screen" width={314} height={554} fetchPriority="high" />
             </div>
           </div>
         </div>

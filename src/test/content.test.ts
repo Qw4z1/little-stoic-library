@@ -7,14 +7,14 @@ const ELECTION = "finding-peace-when-your-candidate-loses-a-stoic-guide-to-2024-
 
 describe("blog rules", () => {
   it("has all 32 existing posts", () => {
-    expect(allPosts).toHaveLength(32);
+    expect(allPosts).toHaveLength(33);
   });
   it("lists 12 per page, newest first", () => {
     const { items, totalPages } = listPosts({ page: 1 });
     expect(PAGE_SIZE).toBe(12);
     expect(items).toHaveLength(12);
     expect(totalPages).toBe(3);
-    expect(items[0]?.slug).toBe("when-everything-falls-apart-how-stoicism-becomes-your-anchor");
+    expect(items[0]?.slug).toBe("dichotomy-of-control-practical-guide");
   });
   it("never features the election post", () => {
     expect(getFeatured().map((p) => p.slug)).not.toContain(ELECTION);

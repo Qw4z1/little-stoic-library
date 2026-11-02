@@ -4,7 +4,7 @@ import { AppDownloadCard } from "@/components/StoreBadges";
 import { Breadcrumbs } from "@/components/SiteChrome";
 import { PostGrid } from "@/components/PostCard";
 import { formatDate, getPost, getRelated, promptFor, renderPost, toMeta } from "@/lib/posts";
-import { AUTHOR, SITE_NAME, absUrl, getHub, hubPath } from "@/lib/site";
+import { SITE_NAME, absUrl, getHub, hubPath } from "@/lib/site";
 import { breadcrumbLd, seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/$slug")({
@@ -110,13 +110,6 @@ function PostPage() {
 
       <AppDownloadCard placement="post_end" title="Keep the practice going" />
 
-      <section aria-labelledby="author-heading" className="mt-12 flex gap-4 border-t border-border pt-8">
-        <img src={icon} alt={`${AUTHOR.name} avatar`} width={64} height={64} loading="lazy" className="h-16 w-16 rounded-full" />
-        <div>
-          <h2 id="author-heading" className="text-xl">About {post.author}</h2>
-          <p className="mt-1 text-muted-foreground">{AUTHOR.bio}</p>
-        </div>
-      </section>
 
       {related.length > 0 && (
         <section className="mt-16" aria-labelledby="related-heading">

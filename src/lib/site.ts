@@ -60,7 +60,6 @@ export const FEATURED_GUIDES = [
 
 export const AUTHOR = {
   name: "Daily Stoic Wisdom",
-  bio: "[Placeholder bio] Short author bio goes here: who writes these posts and why.",
 };
 
 export function absUrl(path: string) {

@@ -6,7 +6,7 @@ Sabumbi is the Data Controller in relation to the Processing of Personal Data li
 
 We will also list our Data Processors so that you can feel 100% confident about where your Personal Data is stored and Processed.
 
-The Policy informs about our handling of Personal Data in cases where you communicate with us, use the Service, or visit our website [https://sabumbi.se](https://sabumbi.se/) (together "Features").
+The Policy informs about our handling of Personal Data in cases where you communicate with us, use the Service, or visit our website [https://dailystoicwisdom.app](https://dailystoicwisdom.app/) (together "Features").
 
 ### Definitions
 
@@ -22,13 +22,13 @@ The Policy informs about our handling of Personal Data in cases where you commun
 
 "Data Subject" means the living, physical person whose Personal Data is processed.
 
-"Service" Affirmado, affirmations to manifest your greater self.
+"Service" Daily Stoic Wisdom, daily Stoic quotes and reflection prompts.
 
 ### Sabumbi’s Data Controller responsibility
 
 The information in this Policy covers the Processing of Personal Data for which Sabumbi is the Data Controller, i.e., the Processing for which we determine the purpose (why a Processing is done) and the means (how, what Personal Data, for how long, etc.). The Policy does not describe how we process Personal Data as a Data Processor - i.e., when we process Personal Data on behalf of our customers.
 
-Sabumbi's business area is to create and operate a mobile application focusing on affirmations for personal growth. To optimize any of Affirmado’s apps, we need to collect data from our users. We mainly process your data for the following purposes: to administer your account, make the application available, and integrate the application with third-party services, as well as to improve your experience with the application and make it more tailored and relevant.
+Sabumbi's business area is to create and operate a mobile application focusing on Stoic wisdom for personal growth. To optimize Daily Stoic Wisdom, we need to collect data from our users. We mainly process your data for the following purposes: to administer your account (if you choose to create one), make the application available, and integrate the application with third-party services, as well as to improve your experience with the application and make it more tailored and relevant.
 
 ### AI Disclosure
 
@@ -64,7 +64,7 @@ In the list below, we indicate (to the extent possible) the period for which Per
 
 #### Processing
 
-Processing and purpose of the Processing: Registering user accounts to enable the customer to log in.
+Processing and purpose of the Processing: Registering optional user accounts to enable the customer to log in and sync their data between devices. An account is not needed to use the app.
 
 Personal Data: Nick name (optional), Email address or private relay in the case of Sign In with Apple.
 

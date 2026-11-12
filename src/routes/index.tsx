@@ -13,7 +13,7 @@ const FAQ: { q: string; a: string }[] = [
   { q: "Is it free?", a: "Yes, it is free to start. Premium is optional. You can upgrade monthly, yearly or once for life. See today's price in the App Store or Google Play." },
   { q: "Do I need an account?", a: "No. You can use Daily Stoic Wisdom without creating an account." },
   { q: "Which devices does it work on?", a: "iPhone, iPad, Android and Apple silicon Mac." },
-  { q: "What data do you collect?", a: "[Placeholder: describe what data the app collects and why.] Full details are in our Privacy Policy." },
+  { q: "What data do you collect?", a: "You don't need an account. If you create one to sync between devices, we store your email address (or Apple's private relay address) and an optional nickname. We also collect basic usage information such as IP address, language and operating system. Full details are in our Privacy Policy." },
   { q: "How do I cancel Premium?", a: "Subscriptions are managed by Apple or Google. On iPhone or iPad, open Settings, tap your name, then Subscriptions. On Android, open Google Play, tap your profile, then Payments & subscriptions. A lifetime purchase is a one-time payment, so there is nothing to cancel." },
   { q: "Who makes it?", a: `${COMPANY}, a small indie team in Stockholm, Sweden. Questions? Email ${SUPPORT_EMAIL}.` },
 ];

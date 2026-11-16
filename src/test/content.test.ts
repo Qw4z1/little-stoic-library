@@ -6,15 +6,15 @@ import { buildSitemap } from "@/routes/sitemap[.]xml";
 const ELECTION = "finding-peace-when-your-candidate-loses-a-stoic-guide-to-2024-election-season";
 
 describe("blog rules", () => {
-  it("has all 35 existing posts", () => {
-    expect(allPosts).toHaveLength(35);
+  it("has all 36 existing posts", () => {
+    expect(allPosts).toHaveLength(36);
   });
   it("lists 12 per page, newest first", () => {
     const { items, totalPages } = listPosts({ page: 1 });
     expect(PAGE_SIZE).toBe(12);
     expect(items).toHaveLength(12);
     expect(totalPages).toBe(3);
-    expect(items[0]?.slug).toBe("stoic-evening-review");
+    expect(items[0]?.slug).toBe("what-stoicism-is-not");
   });
   it("never features the election post", () => {
     expect(getFeatured().map((p) => p.slug)).not.toContain(ELECTION);
